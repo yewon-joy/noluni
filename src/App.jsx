@@ -3,7 +3,7 @@ import { BrowserRouter } from 'react-router-dom'
 import './App.css'
 import Header from './component/Header'
 import Menu from './component/Menu'
-import Slide from './component/slide'
+import Slide from './component/Slide'
 import Tabmenu from './component/Tabmenu'
 import Footer from './component/Footer'
 
